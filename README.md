@@ -66,19 +66,11 @@ AI Email Assistant helps users generate professional emails instantly. Simply en
 
 ### Home Page
 
-> Add your homepage screenshot here.
-
-```
-screenshots/home.png
-```
+![Home Page](screenshots/home.png)
 
 ### Email Generator
 
-> Add your generator screenshot here.
-
-```
-screenshots/generator.png
-```
+![Email Generator](screenshots/generator.png)
 
 ---
 
