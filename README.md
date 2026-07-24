@@ -108,7 +108,7 @@ AI-Email-Assistant/
 Clone the repository
 
 ```bash
-git clone https://github.com/ubaidullahzafar789-cyber/AI-Email-Assistant.git
+ https://github.com/ubaidullahzafar789-cyber/AI-Email-Assistant.git
 ```
 
 Go to the project folder
@@ -155,13 +155,13 @@ Or use VS Code Live Server.
 
 ## 👨‍💻 Author
 
-**Ubaidullah Zafar**
+**Ubaid Ullah**
 
 GitHub:
 https://github.com/ubaidullahzafar789-cyber
 
 LinkedIn:
-(Add your LinkedIn profile link)
+https://www.linkedin.com/in/ubaidullahzafar789/
 
 ---
 
