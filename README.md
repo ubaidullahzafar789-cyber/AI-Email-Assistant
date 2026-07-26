@@ -153,7 +153,7 @@ GitHub:
 https://github.com/ubaidullahzafar789-cyber
 
 LinkedIn:
-https://www.linkedin.com/in/ubaidullahzafar789/
+https://www.linkedin.com/in/ubaid-ullah-925094424?utm_source=share_via&utm_content=profile&utm_medium=member_android
 
 ---
 
