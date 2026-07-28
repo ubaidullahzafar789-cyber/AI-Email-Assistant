@@ -100,7 +100,7 @@ AI-Email-Assistant/
 Clone the repository
 
 ```bash
- https://github.com/ubaidullahzafar789-cyber/AI-Email-Assistant.git
+git clone https://github.com/ubaidullahzafar789-cyber/AI-Email-Assistant.git
 ```
 
 Go to the project folder
