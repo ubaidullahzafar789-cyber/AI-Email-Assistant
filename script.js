@@ -21,7 +21,7 @@ generateBtn.addEventListener("click", async () => {
 
     try {
 
-        const response = await fetch("http://localhost:5678/webhook/generate-email", {
+        const response = await fetch("https://slight-harmony-expression-saved.trycloudflare.com/webhook/generate-email", {
             method: "POST",
             headers: {
                 "Content-Type": "application/json"
