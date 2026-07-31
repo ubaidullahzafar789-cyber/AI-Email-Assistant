@@ -21,7 +21,7 @@ generateBtn.addEventListener("click", async () => {
 
     try {
 
-        const response = await fetch("https://rocky56964.app.n8n.cloud/webhook/generate-email", {
+        const response = await fetch("http://localhost:5678/webhook/generate-email", {
             method: "POST",
             headers: {
                 "Content-Type": "application/json"
